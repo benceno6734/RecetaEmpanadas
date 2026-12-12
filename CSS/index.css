@@ -1,0 +1,102 @@
+.titulo {font-family: Playfair Display;
+         font-size:50px;
+         align-self: center;
+}
+
+.subtitulo {
+    font-family: "Lora", serif;
+}
+
+.parrafo {
+    font-family: "Nunito Sans", sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.bajada {
+    font-style: italic;
+    font-weight: 500;
+}
+
+.cierre-receta {
+    margin: 24px 0;
+    padding: 18px;
+    border: 2px solid #8b4e24;
+    border-radius: 16px;
+    background-color: #f5dfbd;
+    color: #4a2b17;
+    font-family: "Lora", serif;
+    font-size: clamp(1.35rem, 2.5vw, 2rem);
+    text-align: center;
+}
+
+.video-receta {
+    width: 100%;
+    max-width: 560px;
+    aspect-ratio: 16 / 9;
+    border-radius: 20px;
+}
+
+.redes {height:100px; width: auto;
+border-radius: 50%;
+transition: transform 0.2s ease;
+}
+
+header {display: flex;
+    align-items: center;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    align-items: space-evenly;
+    background-color: burlywood;
+    border: 3px solid rgb(26, 26, 26);
+    padding: 10px;
+}
+
+.logo {height: 100px; width: 100px;
+    border: solid antiquewhite;
+}
+
+body {background-image:url("../Multimedia/fondoxd.jpg")
+}
+
+aside {display:flex;
+    flex-direction: column;
+    margin: 20px;
+    padding: 20px;
+    gap: 30px;
+    border: 8px solid rgba(223, 223, 67, 0.507);
+    background-color: burlywood;
+    justify-content: space-evenly;
+}
+main {display:flex;
+    flex-direction: column;
+    align-items:center;
+}
+.bodi {display: flex;
+}
+
+footer {display:flex;
+    align-items: center;
+    flex-wrap:wrap;
+    justify-content: space-around;
+    align-items: space-evenly;
+    background-color: burlywood;
+    border: 3px solid rgb(26, 26, 26);
+    padding: 10px;
+}
+
+aside img {
+  width: 500px;
+  height: auto;
+  
+}
+
+.redes:hover {
+  transform: scale(1.1);
+}
+
+.audio {transition: transform 0.2s ease;
+}
+
+.audio:hover {transform: scale(1.1);
+}
