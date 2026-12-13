@@ -1,4 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Cookie&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
 
 body {
     display: flex;
@@ -11,8 +12,8 @@ nav {
     flex-direction: row;
     width: auto;
     height: 100px;
-    background-color: rgb(109, 73, 62);
-    border: solid rgb(96, 68, 59);
+    background-color: rgb(38, 103, 105);
+    border: solid rgb(29, 79, 82);
     align-items: center;
 }
 
@@ -33,8 +34,8 @@ header {
     flex-wrap: wrap;
     justify-content: space-around;
     align-items: space-evenly;
-    background-color: rgb(180, 122, 98);
-    border: 3px solid rgb(96, 68, 59);
+    background-color: rgb(117, 190, 181);
+    border: 3px solid rgb(29, 79, 82);
     padding: 23px;
 }
 
@@ -46,11 +47,13 @@ main {
 aside {
     display: flex;
     flex-direction: column;
+    flex: 0 0 30%;
+    min-width: 0;
     margin: 20px;
     padding: 20px;
     gap: 30px;
-    border: 8px solid rgba(183, 142, 83, 0.65);
-    background-color: rgb(180, 122, 98);
+    border: 8px solid rgba(92, 201, 188, 0.65);
+    background-color: rgb(117, 190, 181);
     justify-content: space-evenly;
 }
 
@@ -60,19 +63,20 @@ footer {
     flex-wrap: wrap;
     justify-content: space-around;
     align-items: space-evenly;
-    background-color: rgb(180, 122, 98);
-    border: 3px solid rgb(96, 68, 59);
+    background-color: rgb(117, 190, 181);
+    border: 3px solid rgb(29, 79, 82);
     padding: 10px;
 }
 
 .Navegador {
-    
+    font-family:Roboto condensed;
+    font-size:larger;
 }
 
 .logo {
     height: 100px;
     width: auto;
-    border: solid rgb(248, 237, 228);
+    border: solid rgb(220, 247, 242);
 }
 
 .titulo {
@@ -88,7 +92,7 @@ footer {
     width: auto;
     border-radius: 50%;
     transition: transform 0.2s ease;
-    border: solid rgb(156, 99, 74);
+    border: solid rgb(72, 160, 153);
 }
 
 .redes:hover {
@@ -115,6 +119,12 @@ footer {
 }
 
 .video-receta {
+    height: 375px;
+    width: auto;
+    aspect-ratio: 16/9;
+    border: 5px solid rgb(92, 201, 188);
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(29, 79, 82, 0.35);
 }
 
 .hover {
@@ -128,11 +138,11 @@ footer {
 .webmaster {
     margin: 0;
     padding: 10px 16px;
-    color: rgb(248, 237, 228);
-    background-color: rgb(109, 73, 62);
-    border: 2px solid rgba(183, 142, 83, 0.65);
+    color: rgb(220, 247, 242);
+    background-color: rgb(38, 103, 105);
+    border: 2px solid rgba(92, 201, 188, 0.65);
     border-radius: 12px;
-    box-shadow: 0 9px 10px rgba(96, 68, 59, 0.25);
+    box-shadow: 0 9px 10px rgba(29, 79, 82, 0.25);
     font-family: "Nunito Sans", sans-serif;
     font-weight: 700;
 }
@@ -140,7 +150,36 @@ footer {
 .mapinha {
     display: block;
     max-width: 100%;
-    border: 3px solid rgb(96, 68, 59);
+    border: 3px solid rgb(29, 79, 82);
     border-radius: 14px;
-    box-shadow: 0 8px 18px rgba(96, 68, 59, 0.28);
+    box-shadow: 0 8px 18px rgba(29, 79, 82, 0.28);
+}
+
+.carruima {
+    position: relative;
+    height: 375px;
+    width: 100%;
+}
+
+.carruima img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.carousel-caption {
+    position: absolute;
+    right: 15%;
+    bottom: 1rem;
+    left: 15%;
+    z-index: 2;
+    background-color: rgba(29, 79, 82, 0.55);
+    border-radius: 8px;
+    color: rgb(255, 255, 255);
+    padding: 8px;
+    text-align: center;
+}
+
+.imaside {
+    height: 375px;
+    width: 100%;
 }
