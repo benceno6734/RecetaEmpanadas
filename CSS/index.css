@@ -256,6 +256,7 @@ ol.parrafo {
 .video-receta {
     height: auto;
     width: fit-content;
+    max-width: 800px;
     aspect-ratio: 16/9;
     border: 5px solid rgb(92, 201, 188);
     border-radius: 14px;
