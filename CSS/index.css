@@ -1,102 +1,146 @@
-.titulo {font-family: Playfair Display;
-         font-size:50px;
-         align-self: center;
+@import url('https://fonts.googleapis.com/css2?family=Cookie&display=swap');
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-image: url("../Multimedia/fondoxd.jpg");
 }
 
-.subtitulo {
-    font-family: "Lora", serif;
-}
-
-.parrafo {
-    font-family: "Nunito Sans", sans-serif;
-    font-size: 1.1rem;
-    line-height: 1.6;
-}
-
-.bajada {
-    font-style: italic;
-    font-weight: 500;
-}
-
-.cierre-receta {
-    margin: 24px 0;
-    padding: 18px;
-    border: 2px solid #8b4e24;
-    border-radius: 16px;
-    background-color: #f5dfbd;
-    color: #4a2b17;
-    font-family: "Lora", serif;
-    font-size: clamp(1.35rem, 2.5vw, 2rem);
-    text-align: center;
-}
-
-.video-receta {
-    width: 100%;
-    max-width: 560px;
-    aspect-ratio: 16 / 9;
-    border-radius: 20px;
-}
-
-.redes {height:100px; width: auto;
-border-radius: 50%;
-transition: transform 0.2s ease;
-}
-
-header {display: flex;
+nav {
+    display:flex;
+    flex-direction: row;
+    width: auto;
+    height: 100px;
+    background-color: rgb(109, 73, 62);
+    border: solid rgb(96, 68, 59);
     align-items: center;
-    flex-wrap:wrap;
+}
+
+nav ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    list-style: none;
+    width: 100%;
+    align-items: center;
+    margin: 0;
+}
+
+header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
     justify-content: space-around;
     align-items: space-evenly;
-    background-color: burlywood;
-    border: 3px solid rgb(26, 26, 26);
-    padding: 10px;
+    background-color: rgb(180, 122, 98);
+    border: 3px solid rgb(96, 68, 59);
+    padding: 23px;
 }
 
-.logo {height: 100px; width: 100px;
-    border: solid antiquewhite;
+main {
+    display: flex;
+    flex-direction: row;
 }
 
-body {background-image:url("../Multimedia/fondoxd.jpg")
-}
-
-aside {display:flex;
+aside {
+    display: flex;
     flex-direction: column;
     margin: 20px;
     padding: 20px;
     gap: 30px;
-    border: 8px solid rgba(223, 223, 67, 0.507);
-    background-color: burlywood;
+    border: 8px solid rgba(183, 142, 83, 0.65);
+    background-color: rgb(180, 122, 98);
     justify-content: space-evenly;
 }
-main {display:flex;
-    flex-direction: column;
-    align-items:center;
-}
-.bodi {display: flex;
-}
 
-footer {display:flex;
+footer {
+    display: flex;
     align-items: center;
-    flex-wrap:wrap;
+    flex-wrap: wrap;
     justify-content: space-around;
     align-items: space-evenly;
-    background-color: burlywood;
-    border: 3px solid rgb(26, 26, 26);
+    background-color: rgb(180, 122, 98);
+    border: 3px solid rgb(96, 68, 59);
     padding: 10px;
 }
 
-aside img {
-  width: 500px;
-  height: auto;
-  
+.Navegador {
+    
+}
+
+.logo {
+    height: 100px;
+    width: auto;
+    border: solid rgb(248, 237, 228);
+}
+
+.titulo {
+    display: flex;
+    align-self: center;
+    font-family: Cookie;
+    font-size: 60px;
+    font-style: italic;
+}
+
+.redes {
+    height: 100px;
+    width: auto;
+    border-radius: 50%;
+    transition: transform 0.2s ease;
+    border: solid rgb(156, 99, 74);
 }
 
 .redes:hover {
-  transform: scale(1.1);
+    transform: scale(1.1);
 }
 
-.audio {transition: transform 0.2s ease;
+.subtitulo {
 }
 
-.audio:hover {transform: scale(1.1);
+.parrafo {
+}
+
+.bajada {
+    font-style: italic;
+    font-weight: 600;
+}
+
+.audio {
+    transition: transform 0.2s ease;
+}
+
+.audio:hover {
+    transform: scale(1.1);
+}
+
+.video-receta {
+}
+
+.hover {
+    transition: transform 0.2s ease;
+}
+
+.hover:hover {
+    transform: scale(1.1);
+}
+
+.webmaster {
+    margin: 0;
+    padding: 10px 16px;
+    color: rgb(248, 237, 228);
+    background-color: rgb(109, 73, 62);
+    border: 2px solid rgba(183, 142, 83, 0.65);
+    border-radius: 12px;
+    box-shadow: 0 9px 10px rgba(96, 68, 59, 0.25);
+    font-family: "Nunito Sans", sans-serif;
+    font-weight: 700;
+}
+
+.mapinha {
+    display: block;
+    max-width: 100%;
+    border: 3px solid rgb(96, 68, 59);
+    border-radius: 14px;
+    box-shadow: 0 8px 18px rgba(96, 68, 59, 0.28);
 }
